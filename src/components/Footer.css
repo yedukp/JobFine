@@ -1,0 +1,27 @@
+.footer {
+  background: var(--dark);
+  color: #fff;
+  padding: 2.5rem 0;
+}
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+.footer nav {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.9rem;
+}
+.footer small {
+  opacity: 0.7;
+}
+
+@media (max-width: 700px) {
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}

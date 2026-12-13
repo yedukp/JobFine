@@ -1,0 +1,57 @@
+:root {
+  --green: #0db46c;
+  --dark: #0b3b3a;
+  --lavender: #d8d0f6;
+  --bg: #f4f4f4;
+  --text: #0b2a29;
+  --muted: #6b7a7a;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html,
+body {
+  overflow-x: hidden;
+}
+body {
+  font-family: "Lexend", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+#root {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+.container {
+  width: min(1200px, 92%);
+  margin-inline: auto;
+}
+
+.btn {
+  background: var(--green);
+  color: #fff;
+  border: 0;
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.btn:hover {
+  filter: brightness(0.93);
+}

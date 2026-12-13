@@ -1,0 +1,43 @@
+.jobs {
+  padding: 3rem 0 4rem;
+  scroll-margin-top: 1rem;
+}
+.jobs-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.job-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+.job-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 1.4rem;
+  display: grid;
+  gap: 0.5rem;
+  border: 1px solid #e8e8e8;
+}
+.job-card h3 {
+  font-weight: 500;
+  font-size: 1.15rem;
+}
+.job-card p {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.tag {
+  justify-self: start;
+  background: var(--lavender);
+  font-size: 0.7rem;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+}
+.empty {
+  color: var(--muted);
+  padding: 2rem 0;
+}
