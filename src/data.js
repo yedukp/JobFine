@@ -1,6 +1,14 @@
 export const navLinks = ["Platform", "Solution", "Resources", "Company"];
 
-export const brands = ["aws", "Walmart", "HBO", "Vanguard", "TIME", "Levi's"];
+export const brands = [
+  { name: "AWS", logo: "/logos/aws-com.svg" },
+  { name: "Walmart", logo: "/logos/walmart-com.svg" },
+  { name: "HBO", logo: "/logos/hbo-com.svg" },
+  { name: "Vanguard", logo: "/logos/Vanguard.svg.png" },
+  { name: "TIME", logo: "/logos/time.png" },
+  { name: "Levi's", logo: "/logos/levis-com.svg" },
+];
+
 
 export const categories = [
   { id: 1, name: "Design", icon: "🎨", count: 320 },
